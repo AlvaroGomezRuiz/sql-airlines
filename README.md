@@ -4,7 +4,7 @@ Doce consultas de lectura sobre la demo Airlines de PostgreSQL. El fichero con l
 
 ## Cómo ejecutarlas
 
-Hace falta PostgreSQL con la demo ligera Airlines importada (el esquema se llama `bookings`). Estas consultas se probaron con el volcado `demo-small-en` del 15/08/2017, en PostgreSQL 18.
+Hace falta PostgreSQL con la demo ligera Airlines importada (el esquema se llama `bookings`). Estas consultas se probaron con el volcado `demo-small-en` del 15/08/2017, en PostgreSQL 18. El volcado oficial es https://edu.postgrespro.com/demo-small-en.zip.
 
 En pgAdmin: abre la base, Query Tool, carga `IntroBBDD.sql` y ejecútalo.
 
